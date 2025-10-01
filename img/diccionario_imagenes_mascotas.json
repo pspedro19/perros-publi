@@ -1,0 +1,92 @@
+{
+  "diccionario_imagenes": {
+    "imagen_1": {
+      "nombre_original": "28c6d033-6151-4b86-a1a9-2476630085e0.jpg",
+      "nombre_nuevo": "perros-gatos-collage-fondo-azul.jpg",
+      "alt": "Grupo de perros y gatos mirando a la cámara sobre fondo azul claro",
+      "descripcion": "Collage con perros y gatos a ambos lados dejando espacio central libre; ideal para banner o portada",
+      "descripcion_detallada": "Foto grupal de perros y gatos de diferentes razas posando juntos sobre un fondo azul claro. Incluye un border collie, un bulldog francés, un rottweiler y varios gatos domésticos",
+      "keywords": ["perros", "gatos", "collage", "banner", "fondo azul", "mascotas", "grupo"],
+      "uso_sugerido": "Banner web, portada de sitio, header de redes sociales"
+    },
+    "imagen_2": {
+      "nombre_original": "502126af-6516-4671-9bae-e7ea46f01534.jpg",
+      "nombre_nuevo": "mosaico-perros-gatos-fondos-colores.jpg",
+      "alt": "Mosaico de retratos de perros y gatos en bloques de colores vivos",
+      "descripcion": "Grid pop-art con múltiples razas de perros y gatos sobre fondos multicolor; útil para catálogos o redes",
+      "descripcion_detallada": "Collage en formato de cuadrícula con 40 retratos individuales de perros y gatos sobre fondos de colores vibrantes (amarillo, azul, rosa, verde, naranja, púrpura)",
+      "keywords": ["mosaico", "retratos", "multicolor", "razas", "pop art", "grid", "colores vibrantes"],
+      "uso_sugerido": "Catálogo de productos, galería de mascotas, diseño de redes sociales"
+    },
+    "imagen_3": {
+      "nombre_original": "47f4990b-3259-48ba-800a-deaa19668d22.jpg",
+      "nombre_nuevo": "alimentacion-natural-perros-gatos-portada.jpg",
+      "alt": "Portada con texto 'Alimentación natural en perros y gatos' y platos con ingredientes crudos",
+      "descripcion": "Diseño tipo portada informativa sobre dieta natural para mascotas con bowls y animales a los lados",
+      "descripcion_detallada": "Banner informativo sobre alimentación natural para mascotas con texto en español, mostrando platos con comida fresca y fotos de un gato y un perro",
+      "keywords": ["alimentación natural", "portada", "mascotas", "raw", "infografía", "dieta", "educativo"],
+      "uso_sugerido": "Material educativo, blog veterinario, infografía nutricional"
+    },
+    "imagen_4": {
+      "nombre_original": "29e7ab5f-3277-422f-985d-ac7963d49cbb.jpg",
+      "nombre_nuevo": "perro-gato-bowl-dieta-cruda-fondo-verde.jpg",
+      "alt": "Perro y gato junto a un bowl con carne, hígado, huevo y zanahorias sobre fondo verde",
+      "descripcion": "Composición limpia que ilustra ingredientes de una dieta cruda para perro y gato",
+      "descripcion_detallada": "Border collie negro y blanco junto a un gato gris posando con un bowl de comida natural que incluye carne cruda, huevo y vegetales sobre fondo verde menta",
+      "keywords": ["dieta cruda", "barf", "ingredientes", "perro", "gato", "alimentación natural", "border collie"],
+      "uso_sugerido": "Artículos sobre nutrición animal, promoción dieta BARF, consultorios veterinarios"
+    },
+    "imagen_5": {
+      "nombre_original": "0b3a4e21-a367-471b-8ca2-3a6a4043e5c7.jpg",
+      "nombre_nuevo": "importancia-medicion-racion-perros-gatos-ilustracion.jpg",
+      "alt": "Ilustración sobre medir la ración en la alimentación de perros y gatos",
+      "descripcion": "Arte vectorial educativo con sacos de comida y texto que resalta medir porciones adecuadas",
+      "descripcion_detallada": "Infografía educativa sobre la importancia de medir las porciones de alimento para perros y gatos, con ilustraciones de bolsas de comida y un bowl con croquetas",
+      "keywords": ["porciones", "ración", "ilustración", "educativo", "mascotas", "alimentación", "medición"],
+      "uso_sugerido": "Material educativo veterinario, guías de alimentación, infografías nutricionales"
+    },
+    "imagen_6": {
+      "nombre_original": "cdddac1f-65e3-4128-847f-319e9865bc14.jpg",
+      "nombre_nuevo": "gato-comiendo-bowl-huevo-brocoli-atun.jpg",
+      "alt": "Gato comiendo de un bowl con huevo, brócoli y atún junto a un bebedero",
+      "descripcion": "Foto close-up de un gato degustando alimentos en un plato metálico; enfoque en ingredientes caseros",
+      "descripcion_detallada": "Gato atigrado comiendo de un bowl metálico con comida natural que incluye huevo cocido, carne y vegetales verdes",
+      "keywords": ["gato", "comida", "bowl", "casero", "ingredientes", "alimentación natural", "nutrición felina"],
+      "uso_sugerido": "Blogs de nutrición felina, recetas caseras para gatos, material veterinario"
+    },
+    "imagen_7": {
+      "nombre_original": "7b95cb99-3867-4d3c-9954-4e74d3bab19e.jpg",
+      "nombre_nuevo": "nutricion-mascotas-grupos-alimentos-perro-gato.jpg",
+      "alt": "Perro cachorro y gato con bowls de croquetas, verduras y carne, rodeados de iconos nutricionales",
+      "descripcion": "Composición didáctica que muestra grupos de alimentos y nutrientes para mascotas",
+      "descripcion_detallada": "Cachorro golden retriever y gato gris con tres bowls mostrando diferentes opciones de alimentación (vegetales, croquetas, carne) con iconos de nutrientes alrededor",
+      "keywords": ["nutrición", "grupos de alimentos", "perro", "gato", "educativo", "golden retriever", "nutrientes"],
+      "uso_sugerido": "Material educativo sobre nutrición, presentaciones veterinarias, guías alimenticias"
+    },
+    "imagen_8": {
+      "nombre_original": "d777f56e-a171-4b63-a33e-d838cd41e1ca.jpg",
+      "nombre_nuevo": "plato-barf-perro-ingredientes-crudos-vista-superior.jpg",
+      "alt": "Plato BARF con carne, vísceras, huevo y verduras entre las patas de un perro",
+      "descripcion": "Toma cenital que resalta ingredientes de una ración BARF; estética minimalista",
+      "descripcion_detallada": "Vista cenital de un bowl con dieta BARF incluyendo variedad de carnes crudas, huesos, vegetales y frutas, con las patas de un perro enmarcando la escena",
+      "keywords": ["BARF", "dieta cruda", "perro", "ingredientes", "vista superior", "alimentación natural", "raw feeding"],
+      "uso_sugerido": "Promoción dieta BARF, tutoriales de alimentación cruda, material comercial"
+    },
+    "imagen_9": {
+      "nombre_original": "0e9b52c0-cdf0-406e-a9aa-d5426648beb2.jpg",
+      "nombre_nuevo": "border-collie-verduras-retrato-gourmet.jpg",
+      "alt": "Retrato de border collie con verduras coloridas al fondo",
+      "descripcion": "Imagen estilizada de perro con vegetales; comunica alimentación saludable y natural",
+      "descripcion_detallada": "Border collie negro y blanco rodeado de vegetales frescos coloridos incluyendo pimientos rojos, brócoli, zanahorias y verduras verdes",
+      "keywords": ["border collie", "verduras", "retrato", "saludable", "estilizado", "alimentación natural", "vegetales"],
+      "uso_sugerido": "Campañas de alimentación saludable, packaging de productos naturales, publicidad veterinaria"
+    }
+  },
+  "metadata": {
+    "total_imagenes": 9,
+    "fecha_creacion": "2024",
+    "categoria": "Nutrición y alimentación de mascotas",
+    "formato_original": "jpg",
+    "uso_principal": "Material educativo y promocional sobre alimentación natural para perros y gatos"
+  }
+}

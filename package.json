@@ -1,0 +1,82 @@
+{
+  "name": "recetas-peludos-landing",
+  "version": "1.0.0",
+  "description": "Landing page para recetas caseras de mascotas - MVPc listo para desplegar",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 3000 -o",
+    "dev": "npx live-server --port=3000 --open=/",
+    "build": "echo 'No build process needed - static files ready'",
+    "deploy:netlify": "npx netlify deploy --prod --dir=.",
+    "deploy:vercel": "npx vercel --prod",
+    "test": "echo 'No tests configured'",
+    "validate": "echo 'Validating files...' && ls -la index.html && echo 'OK'"
+  },
+  "keywords": [
+    "landing-page",
+    "mascotas",
+    "recetas",
+    "hotmart",
+    "conversion",
+    "mvp"
+  ],
+  "author": "RecetasPeludos",
+  "license": "MIT",
+  "homepage": "https://recetaspeludos.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/usuario/recetas-peludos.git"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "config.js",
+    "hotmart-config.js",
+    "env-config.js",
+    ".env.example",
+    "img/",
+    "README.md"
+  ],
+  "deployment": {
+    "type": "static",
+    "platforms": [
+      "netlify",
+      "vercel",
+      "github-pages",
+      "firebase-hosting"
+    ],
+    "requirements": [
+      "Static HTML/CSS/JS",
+      "CDN recommended for images",
+      "HTTPS required for analytics"
+    ]
+  },
+  "analytics": {
+    "supported": [
+      "Google Analytics 4",
+      "Facebook Pixel",
+      "Hotmart Pixel",
+      "Google Tag Manager"
+    ]
+  },
+  "features": {
+    "responsive": true,
+    "analytics": true,
+    "seo-optimized": true,
+    "conversion-optimized": true,
+    "hotmart-ready": true,
+    "whatsapp-integration": true,
+    "exit-intent-popup": true,
+    "countdown-timer": true,
+    "social-proof": true,
+    "env-configurable": true
+  }
+}

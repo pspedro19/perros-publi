@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐾 Recetas Caseras para Perros y Gatos - Alimentación Natural y Saludable</title>
+    <meta name="description" content="Descubre 450+ recetas caseras y naturales para perros y gatos. Alimentación BARF, dietas equilibradas y guías veterinarias. ¡Transforma la salud de tu mascota!">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://recetaspeludos.com/">
+    <meta property="og:title" content="🐾 Recetas Caseras para Perros y Gatos">
+    <meta property="og:description" content="450+ recetas naturales y saludables para tu mascota">
+    <meta property="og:image" content="img/perros-gatos-collage-fondo-azul.jpg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Facebook Pixel -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'TU_PIXEL_ID');
+    fbq('track', 'PageView');
+    </script>
+</head>
+<body>
+    <!-- Barra de Urgencia Superior -->
+    <div class="urgency-bar">
+        <div class="container">
+            <p><i class="fas fa-fire"></i> <strong>OFERTA FLASH:</strong> 70% OFF termina en 
+            <span id="countdown-top">23:59:47</span> 
+            | <i class="fas fa-shopping-cart"></i> Solo quedan <span id="stock">23 packs</span></p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="container">
+                <div class="nav-content">
+                    <div class="logo">
+                        <i class="fas fa-paw"></i>
+                        <span>RecetasPeludos</span>
+                    </div>
+                    <button class="cta-nav" onclick="scrollToOffer()">
+                        <i class="fas fa-gift"></i> ¡QUIERO MI PACK!
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <i class="fas fa-star"></i>
+                        <span>+2,847 Mascotas Transformadas</span>
+                    </div>
+                    <h1>
+                        Transforma la <span class="highlight">Salud y Vitalidad</span> de Tu Peludo con 
+                        <span class="highlight-2">Alimentación Natural Casera</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        450+ recetas veterinario-aprobadas, fáciles de preparar en casa. 
+                        <strong>Sin conservantes, sin químicos, solo ingredientes naturales</strong> 
+                        que tu mascota merece.
+                    </p>
+                    
+                    <!-- Beneficios Hero -->
+                    <div class="hero-benefits">
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Recetas en 15 minutos</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Ingredientes económicos</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Guías veterinarias incluidas</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-cta">
+                        <button class="cta-primary" onclick="scrollToOffer()">
+                            <i class="fas fa-download"></i>
+                            DESCARGAR PACK COMPLETO AHORA
+                            <small>Acceso inmediato por solo $27</small>
+                        </button>
+                        
+                        <div class="trust-indicators">
+                            <div class="trust-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Garantía 30 días</span>
+                            </div>
+                            <div class="trust-item">
+                                <i class="fas fa-download"></i>
+                                <span>Descarga inmediata</span>
+                            </div>
+                            <div class="trust-item">
+                                <i class="fas fa-lock"></i>
+                                <span>Pago 100% seguro</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <img src="img/perros-gatos-collage-fondo-azul.jpg" alt="Grupo de perros y gatos mirando a la cámara sobre fondo azul claro" class="main-hero-img">
+                    <div class="floating-elements">
+                        <div class="floating-badge badge-1">
+                            <i class="fas fa-heart"></i>
+                            <span>450+ Recetas</span>
+                        </div>
+                        <div class="floating-badge badge-2">
+                            <i class="fas fa-star"></i>
+                            <span>Veterinario Aprobado</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problema/Agitación -->
+    <section class="problem-section">
+        <div class="container">
+            <div class="problem-content">
+                <div class="problem-text">
+                    <h2><i class="fas fa-exclamation-triangle"></i> ¿Tu Peludo Sufre de Estos Síntomas?</h2>
+                    <div class="symptoms-grid">
+                        <div class="symptom-item">
+                            <i class="fas fa-times-circle"></i>
+                            <span>Pelo opaco y sin brillo</span>
+                        </div>
+                        <div class="symptom-item">
+                            <i class="fas fa-times-circle"></i>
+                            <span>Problemas digestivos frecuentes</span>
+                        </div>
+                        <div class="symptom-item">
+                            <i class="fas fa-times-circle"></i>
+                            <span>Alergias y picazón constante</span>
+                        </div>
+                        <div class="symptom-item">
+                            <i class="fas fa-times-circle"></i>
+                            <span>Falta de energía y vitalidad</span>
+                        </div>
+                        <div class="symptom-item">
+                            <i class="fas fa-times-circle"></i>
+                            <span>Sobrepeso o bajo peso</span>
+                        </div>
+                        <div class="symptom-item">
+                            <i class="fas fa-times-circle"></i>
+                            <span>Rechaza la comida comercial</span>
+                        </div>
+                    </div>
+                    <div class="problem-cta">
+                        <p class="warning-text">
+                            <strong>La realidad es cruda:</strong> El 87% de los alimentos comerciales contienen 
+                            subproductos, conservantes y químicos que jamás le darías a tu familia.
+                        </p>
+                        <button class="cta-secondary" onclick="scrollToSolution()">
+                            <i class="fas fa-arrow-down"></i>
+                            VER LA SOLUCIÓN NATURAL
+                        </button>
+                    </div>
+                </div>
+                <div class="problem-image">
+                    <img src="img/mosaico-perros-gatos-fondos-colores.jpg" alt="Mosaico de retratos de perros y gatos en bloques de colores vivos">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solución -->
+    <section class="solution-section" id="solution">
+        <div class="container">
+            <div class="solution-header">
+                <h2>La Solución Está en la <span class="highlight">Alimentación Natural</span></h2>
+                <p>Miles de mascotas ya han transformado su salud con nuestras recetas caseras</p>
+            </div>
+            
+            <div class="solution-grid">
+                <div class="solution-card">
+                    <div class="card-image">
+                        <img src="img/alimentacion-natural-perros-gatos-portada.jpg" alt="Portada con texto 'Alimentación natural en perros y gatos' y platos con ingredientes crudos">
+                    </div>
+                    <div class="card-content">
+                        <h3><i class="fas fa-leaf"></i> Alimentación 100% Natural</h3>
+                        <p>Aprende los fundamentos de la nutrición natural para mascotas con nuestra guía completa.</p>
+                        <ul>
+                            <li>Principios de la alimentación natural</li>
+                            <li>Beneficios comprobados científicamente</li>
+                            <li>Transición segura desde alimento comercial</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card">
+                    <div class="card-image">
+                        <img src="img/perro-gato-bowl-dieta-cruda-fondo-verde.jpg" alt="Perro y gato junto a un bowl con carne, hígado, huevo y zanahorias sobre fondo verde">
+                    </div>
+                    <div class="card-content">
+                        <h3><i class="fas fa-utensils"></i> Dieta BARF Completa</h3>
+                        <p>Domina la alimentación cruda biológicamente apropiada con recetas específicas.</p>
+                        <ul>
+                            <li>150+ recetas BARF paso a paso</li>
+                            <li>Proporciones exactas por peso y edad</li>
+                            <li>Lista de ingredientes seguros</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card">
+                    <div class="card-image">
+                        <img src="img/importancia-medicion-racion-perros-gatos-ilustracion.jpg" alt="Ilustración sobre medir la ración en la alimentación de perros y gatos">
+                    </div>
+                    <div class="card-content">
+                        <h3><i class="fas fa-calculator"></i> Porciones Perfectas</h3>
+                        <p>Nunca más te preguntes "¿cuánto le doy?" con nuestras calculadoras incluidas.</p>
+                        <ul>
+                            <li>Calculadora automática de porciones</li>
+                            <li>Ajustes por edad, peso y actividad</li>
+                            <li>Control de peso saludable</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lo que incluye el pack -->
+    <section class="includes-section">
+        <div class="container">
+            <div class="includes-header">
+                <h2><i class="fas fa-gift"></i> ¿Qué Incluye Tu Pack Completo?</h2>
+                <p>Todo lo que necesitas para transformar la alimentación de tu peludo</p>
+            </div>
+
+            <div class="includes-grid">
+                <div class="include-item featured">
+                    <div class="include-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="include-content">
+                        <h3>450+ Recetas Caseras</h3>
+                        <p>Recetas completas para perros y gatos de todas las edades y tamaños</p>
+                        <div class="include-details">
+                            <span class="detail-tag">Para cachorros</span>
+                            <span class="detail-tag">Para adultos</span>
+                            <span class="detail-tag">Para senior</span>
+                        </div>
+                        <div class="value">Valor: $97</div>
+                    </div>
+                </div>
+
+                <div class="include-item">
+                    <div class="include-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <div class="include-content">
+                        <h3>Guías Veterinarias</h3>
+                        <p>12 guías especializadas escritas por veterinarios certificados</p>
+                        <div class="value">Valor: $67</div>
+                    </div>
+                </div>
+
+                <div class="include-item">
+                    <div class="include-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <div class="include-content">
+                        <h3>Calculadoras Nutricionales</h3>
+                        <p>Herramientas para calcular porciones exactas y balanceo nutricional</p>
+                        <div class="value">Valor: $47</div>
+                    </div>
+                </div>
+
+                <div class="include-item">
+                    <div class="include-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <div class="include-content">
+                        <h3>Lista de Alimentos Prohibidos</h3>
+                        <p>73 alimentos tóxicos que debes evitar a toda costa</p>
+                        <div class="value">Valor: $27</div>
+                    </div>
+                </div>
+
+                <div class="include-item">
+                    <div class="include-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <div class="include-content">
+                        <h3>Plan de Transición</h3>
+                        <p>Guía paso a paso para cambiar de alimento comercial a natural</p>
+                        <div class="value">Valor: $37</div>
+                    </div>
+                </div>
+
+                <div class="include-item bonus">
+                    <div class="include-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="include-content">
+                        <h3>BONUS: Grupo VIP</h3>
+                        <p>Acceso exclusivo a nuestra comunidad privada con soporte 24/7</p>
+                        <div class="value">Valor: $97</div>
+                        <span class="bonus-badge">GRATIS</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="total-value">
+                <div class="value-breakdown">
+                    <p class="total-text">Valor Total del Pack:</p>
+                    <p class="total-amount">$372</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería de Resultados -->
+    <section class="results-gallery">
+        <div class="container">
+            <h2><i class="fas fa-star"></i> Resultados Reales de Nuestros Peludos</h2>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="img/gato-comiendo-bowl-huevo-brocoli-atun.jpg" alt="Gato comiendo de un bowl con huevo, brócoli y atún junto a un bebedero">
+                    <div class="gallery-overlay">
+                        <h4>Luna, 3 años</h4>
+                        <p>"Pelo brillante en 2 semanas"</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="img/nutricion-mascotas-grupos-alimentos-perro-gato.jpg" alt="Perro cachorro y gato con bowls de croquetas, verduras y carne, rodeados de iconos nutricionales">
+                    <div class="gallery-overlay">
+                        <h4>Max y Mía</h4>
+                        <p>"Energía increíble desde el día 1"</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="img/plato-barf-perro-ingredientes-crudos-vista-superior.jpg" alt="Plato BARF con carne, vísceras, huevo y verduras entre las patas de un perro">
+                    <div class="gallery-overlay">
+                        <h4>Rocky, 5 años</h4>
+                        <p>"Adiós a las alergias para siempre"</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="img/border-collie-verduras-retrato-gourmet.jpg" alt="Retrato de border collie con verduras coloridas al fondo">
+                    <div class="gallery-overlay">
+                        <h4>Bella, 2 años</h4>
+                        <p>"Perdió 8kg de forma saludable"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="testimonials">
+        <div class="container">
+            <h2><i class="fas fa-heart"></i> Lo Que Dicen Nuestros Clientes</h2>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Mi perro Max tenía alergias terribles. Después de 3 semanas con las recetas de Laura, su piel mejoró completamente y su pelo está brillante como nunca."</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/60?img=1" alt="María González">
+                        <div>
+                            <strong>María González</strong>
+                            <span>Bogotá, Colombia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Tengo 3 gatos y siempre fue un caos alimentarlos. Con estas recetas, ahora todos comen felices y saludables. El grupo VIP es increíble para resolver dudas."</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/60?img=5" alt="Carlos Rodríguez">
+                        <div>
+                            <strong>Carlos Rodríguez</strong>
+                            <span>Medellín, Colombia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Mi veterinario no podía creer los análisis de sangre de Luna después de 2 meses. Todos los valores perfectos. Estas recetas son oro puro."</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/60?img=9" alt="Ana Martínez">
+                        <div>
+                            <strong>Ana Martínez</strong>
+                            <span>Cali, Colombia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Oferta Principal -->
+    <section class="main-offer" id="offer">
+        <div class="container">
+            <div class="offer-content">
+                <div class="offer-header">
+                    <h2><i class="fas fa-fire"></i> Oferta Especial - Solo Hoy</h2>
+                    <p class="offer-subtitle">Transforma la vida de tu peludo por menos de lo que gastas en una consulta veterinaria</p>
+                </div>
+
+                <div class="pricing-container">
+                    <div class="price-comparison">
+                        <div class="price-item old-price">
+                            <span class="price-label">Precio Regular</span>
+                            <span class="price-amount">$372</span>
+                        </div>
+                        <div class="price-item special-price">
+                            <span class="price-label">Precio Especial</span>
+                            <span class="price-amount">$97</span>
+                        </div>
+                        <div class="price-item current-price">
+                            <span class="price-label">SOLO HOY</span>
+                            <span class="price-amount">$27</span>
+                            <span class="savings">¡Ahorras $345!</span>
+                        </div>
+                    </div>
+
+                    <div class="payment-options">
+                        <div class="payment-methods">
+                            <h4><i class="fas fa-credit-card"></i> Formas de Pago</h4>
+                            <div class="methods-grid">
+                                <span><i class="fab fa-cc-visa"></i> Tarjeta</span>
+                                <span><i class="fab fa-paypal"></i> PayPal</span>
+                                <span><i class="fas fa-university"></i> Transferencia</span>
+                                <span><i class="fas fa-mobile-alt"></i> PSE</span>
+                            </div>
+                        </div>
+
+                        <div class="guarantee">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <strong>Garantía Total de 30 Días</strong>
+                                <p>Si no ves resultados, te devolvemos cada centavo</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cta-container">
+                        <button class="cta-buy" onclick="processPurchase()">
+                            <i class="fas fa-shopping-cart"></i>
+                            COMPRAR AHORA - SOLO $27
+                            <small>Acceso inmediato • Descarga en 2 minutos</small>
+                        </button>
+                        
+                        <div class="urgency-text">
+                            <i class="fas fa-clock"></i>
+                            <span>Esta oferta expira en: <strong id="countdown-main">23:59:47</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <div class="container">
+            <h2><i class="fas fa-question-circle"></i> Preguntas Frecuentes</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-chevron-down"></i>
+                        <span>¿Las recetas sirven tanto para perros como para gatos?</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sí, tenemos recetas específicas para perros, para gatos y algunas que sirven para ambos. Cada receta está claramente marcada y adaptada a las necesidades nutricionales específicas de cada especie.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-chevron-down"></i>
+                        <span>¿Qué pasa si mi mascota tiene alergias alimentarias?</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Incluimos una sección completa de recetas hipoalergénicas y una lista detallada de ingredientes alternativos. También tienes acceso al grupo VIP donde puedes consultar casos específicos.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-chevron-down"></i>
+                        <span>¿Cuánto tiempo toma preparar estas recetas?</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>La mayoría de recetas toman entre 10-15 minutos de preparación. Incluimos también recetas de preparación masiva para hacer una vez por semana.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-chevron-down"></i>
+                        <span>¿Realmente funciona la garantía de 30 días?</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutamente. Si por cualquier razón no estás satisfecho, simplemente envíanos un email y te devolvemos el 100% de tu dinero, sin preguntas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i class="fas fa-paw"></i>
+                        <span>RecetasPeludos</span>
+                    </div>
+                    <p>450+ recetas caseras para perros y gatos. Alimentación natural y saludable para tu mejor amigo.</p>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> hola@recetaspeludos.com</p>
+                        <p><i class="fas fa-phone"></i> +57 300 123 4567</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#terminos">Términos y Condiciones</a></li>
+                        <li><a href="#privacidad">Política de Privacidad</a></li>
+                        <li><a href="#garantia">Garantía de 30 días</a></li>
+                        <li><a href="#faq">Preguntas Frecuentes</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Pagos Seguros</h4>
+                    <div class="payment-icons">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-paypal"></i>
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <p><i class="fas fa-lock"></i> SSL Encriptado</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2024 RecetasPeludos | Hecho con <i class="fas fa-heart"></i> para peludos felices</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Flotante -->
+    <a href="https://wa.me/573001234567?text=Hola!%20Vi%20las%20recetas%20para%20mascotas%20y%20quiero%20más%20información" 
+       class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-badge">1</span>
+    </a>
+
+    <!-- Barra lateral de redes -->
+    <div class="social-sidebar">
+        <a href="https://www.instagram.com/recetaspeludos" target="_blank" class="social-icon instagram" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+            <span>10K</span>
+        </a>
+        <a href="https://www.facebook.com/recetaspeludos" target="_blank" class="social-icon facebook" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+            <span>5.2K</span>
+        </a>
+        <a href="https://www.tiktok.com/@recetaspeludos" target="_blank" class="social-icon tiktok" aria-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+            <span>25K</span>
+        </a>
+        <a href="mailto:recetas@recetaspeludos.com" class="social-icon email" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+        </a>
+    </div>
+
+    <!-- Notificaciones de compra -->
+    <div id="purchase-notification" class="notification">
+        <img src="https://i.pravatar.cc/50?img=3" alt="Comprador reciente">
+        <div class="notification-content">
+            <strong>María de Bogotá</strong>
+            <span>compró el pack hace 3 minutos</span>
+        </div>
+        <button class="notification-close" onclick="closeNotification()">&times;</button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="env-config.js"></script>
+    <script src="config.js"></script>
+    <script src="hotmart-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
